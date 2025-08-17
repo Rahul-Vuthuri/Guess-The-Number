@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF‑8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guess The Number</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="box">
+    <h4>🎯 Guess The Number</h4>
+    <input class="answer" type="number" placeholder="Number from 1 to 100" />
+    <button class="btn" onclick="check()">Check</button>
+    <div class="feedback-container">
+      <p class="feedback"></p>
+      <p class="attempts"></p>
+    </div>
+  </div>
+
+  <!-- Celebration Modal -->
+  <div class="msg-container hide">
+    <p id="msg"></p>
+    <p id="attempt-msg"></p>
+    <button id="new-btn">New Game</button>
+  </div>
+
+
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
